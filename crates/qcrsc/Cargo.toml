@@ -1,0 +1,23 @@
+[package]
+name = "qcrsc"
+description = "Quality Control Regularised Spline Correction for repeat-injection metabolomics data, a Rust port of QC:MXP"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+calamine.workspace = true
+csv.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+statrs.workspace = true
+rayon.workspace = true
+rand.workspace = true
+rand_chacha.workspace = true
+nalgebra.workspace = true
+thiserror.workspace = true
+
+[lints]
+workspace = true

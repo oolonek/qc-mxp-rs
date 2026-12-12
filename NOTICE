@@ -1,0 +1,8 @@
+qc-mxp-rs
+Rust port of QC:MXP, Repeat Injection based Quality Control, Batch Correction, Exploration & Data
+Cleaning, by David I. Broadhurst (https://github.com/broadhurstdavid/QC-MXP, DOI
+10.5281/zenodo.11101541), licensed under the Apache License 2.0.
+
+The algorithms, configuration format and workflow follow the QC:MXP Matlab sources at commit
+a592f9cd. The QuickDemo data set and configuration under crates/qcrsc/tests/fixtures come from the
+QC:MXP testdata directory.
